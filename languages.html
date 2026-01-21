@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn Programming | Codeplay</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f0f4f8;
+      margin: 0;
+      padding: 0;
+      color: #111827;
+    }
+
+    /* Navbar */
+    nav {
+      background-color: #0f172a;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 32px;
+      color: #38bdf8;
+    }
+
+    nav .logo {
+      font-weight: bold;
+      font-size: 22px;
+    }
+
+    nav button {
+      background-color: #38bdf8;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      color: #0f172a;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    nav button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 16px rgba(56, 189, 248, 0.4);
+    }
+
+    /* Page title */
+    .page-title {
+      text-align: center;
+      margin: 40px 0 20px 0;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    /* Grid container */
+    .languages-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 20px;
+      padding: 0 20px 40px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Language card */
+    .language-card {
+      background-color: #ffffff;
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .language-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 30px rgba(0,0,0,0.1);
+    }
+
+    .language-card img {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 12px;
+    }
+
+    .language-card h3 {
+      font-size: 16px;
+      margin-bottom: 6px;
+    }
+
+    .language-card p {
+      font-size: 14px;
+      color: #6b7280;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 600px) {
+      .page-title {
+        font-size: 20px;
+      }
+      nav {
+        flex-direction: column;
+        gap: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Codeplay</div>
+    <button onclick="window.location.href='codeplay.html'">Back</button>
+  </nav>
+
+  <!-- Title -->
+  <div class="page-title">I want to learn...</div>
+
+  <!-- Programming languages grid -->
+  <div class="languages-grid">
+    <div class="language-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+      <h3>Python</h3>
+      <p>24M learners</p>
+    </div>
+    <div class="language-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+      <h3>JavaScript</h3>
+      <p>30M learners</p>
+    </div>
+    <div class="language-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+      <h3>Java</h3>
+      <p>22M learners</p>
+    </div>
+    <div class="language-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++">
+      <h3>C++</h3>
+      <p>18M learners</p>
+    </div>
+    <div class="language-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#">
+      <h3>C#</h3>
+      <p>16M learners</p>
+    </div>
+    <div class="language-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg" alt="Ruby">
+      <h3>Ruby</h3>
+      <p>8M learners</p>
+    </div>
+    <div class="language-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP">
+      <h3>PHP</h3>
+      <p>12M learners</p>
+    </div>
+    <div class="language-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" alt="Go">
+      <h3>Go</h3>
+      <p>6M learners</p>
+    </div>
+    <div class="language-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" alt="Swift">
+      <h3>Swift</h3>
+      <p>5M learners</p>
+    </div>
+    <div class="language-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin">
+      <h3>Kotlin</h3>
+      <p>4M learners</p>
+    </div>
+  </div>
+
+</body>
+</html>
